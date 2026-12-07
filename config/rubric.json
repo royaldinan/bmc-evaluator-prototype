@@ -1,0 +1,81 @@
+{
+  "version": "1.0-prototype",
+  "mandatory_elements": [
+    "cover",
+    "study_case",
+    "bmc",
+    "prototype"
+  ],
+  "knockout_max_score": 25.0,
+  "criteria": {
+    "kesesuaian_tema": {
+      "label": "Kesesuaian Tema",
+      "weight": 15,
+      "scale_max": 3,
+      "anchors": {
+        "0": "Tidak relevan dengan tema lomba.",
+        "1": "Menyinggung tema secara umum tapi tidak fokus.",
+        "2": "Relevan dengan tema dan cukup jelas.",
+        "3": "Sangat relevan, spesifik, dan langsung menjawab tema."
+      }
+    },
+    "study_case": {
+      "label": "Study Case & Problem-Solution Fit",
+      "weight": 25,
+      "scale_max": 3,
+      "anchors": {
+        "0": "Tidak ada masalah jelas atau tidak terbaca.",
+        "1": "Masalah relevan tapi hanya asumsi tanpa data.",
+        "2": "Masalah relevan dengan data pendukung, solusi nyambung umum.",
+        "3": "Masalah tajam + data valid, solusi spesifik dan target user realistis."
+      }
+    },
+    "bmc_kelengkapan": {
+      "label": "Kelengkapan 9 Blok BMC",
+      "weight": 20,
+      "scale_max": 3,
+      "anchors": {
+        "0": "BMC tidak ada atau buram parah hingga tidak terbaca.",
+        "1": "Kurang dari 7 blok terbaca/terisi atau sangat dangkal.",
+        "2": "9 blok terisi lengkap dan terbaca jelas.",
+        "3": "9 blok lengkap, spesifik (bukan 'semua kalangan'), dan rapi."
+      }
+    },
+    "bmc_koherensi": {
+      "label": "Logika & Koherensi Antar-Blok BMC",
+      "weight": 15,
+      "scale_max": 3,
+      "anchors": {
+        "0": "Tidak nyambung atau ada kontradiksi berat antar-blok.",
+        "1": "Keterkaitan antar-blok lemah/masih normatif.",
+        "2": "Value Proposition, Customer, dan Revenue saling nyambung.",
+        "3": "Seluruh 9 blok saling mengunci secara logis dan realistis."
+      }
+    },
+    "prototype": {
+      "label": "Kelayakan Prototype",
+      "weight": 25,
+      "scale_max": 3,
+      "anchors": {
+        "0": "Tidak ada prototype atau gambar tidak terbaca.",
+        "1": "Hanya sketsa kasar / gambar stok / konsep abstrak.",
+        "2": "Wireframe atau mockup UI jelas menampilkan fitur utama.",
+        "3": "Mockup lengkap dengan alur pengguna (end-to-end) yang realistis."
+      }
+    }
+  },
+  "bonus_criteria": {
+    "analisis_kompetitor": {
+      "label": "Nilai Plus A: Analisis Kompetitor",
+      "points": 3
+    },
+    "proyeksi_keuangan": {
+      "label": "Nilai Plus B: Proyeksi Keuangan / Unit Economics",
+      "points": 4
+    },
+    "validasi_user": {
+      "label": "Nilai Plus C: Bukti Validasi / Survei User Nyata",
+      "points": 3
+    }
+  }
+}
